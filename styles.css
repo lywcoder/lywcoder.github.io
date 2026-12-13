@@ -578,6 +578,9 @@ section {
 }
 
 .portfolio-info {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
     padding: 1.5rem;
 }
 
@@ -594,6 +597,7 @@ section {
 }
 
 .portfolio-tags {
+    margin-top: auto;
     display: flex;
     gap: 0.5rem;
     flex-wrap: wrap;
@@ -915,7 +919,32 @@ a:focus-visible, button:focus-visible {
     color: var(--primary-color);
     font-size: 0.8125rem;
 }
-.project-more { margin-top: 1.5rem; }
+.project-more {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.75rem 1.25rem;
+    margin-top: 1.5rem;
+}
+.personal-site {
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+}
+.personal-site, .portfolio .blog-link, .portfolio .status-label {
+    color: var(--primary-dark);
+}
+[data-theme="dark"] .personal-site,
+[data-theme="dark"] .portfolio .blog-link,
+[data-theme="dark"] .portfolio .status-label {
+    color: var(--primary-light);
+}
+[data-theme="dark"] .portfolio-info p,
+[data-theme="dark"] .portfolio-tags span {
+    color: var(--text-color);
+}
+.project-more .btn-primary { background: #0965c7; }
+.project-more .btn-primary:hover { background: #0754a6; }
+#vimtip { scroll-margin-top: 6rem; }
 .portfolio-grid, .blog-grid {
     grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
 }
